@@ -1,5 +1,8 @@
 import streamlit as st
 from agent_graph import run_multi_node_agent  # Make sure this is correctly imported
+from logger_config import get_logger
+
+logger = get_logger(__name__)
 
 st.title("🧠 Resume Matcher with Groq Agent")
 
@@ -17,7 +20,9 @@ if uploaded_file and st.button("Match Resume"):
         st.error("Uploaded resume is empty!")
     else:
         with st.spinner("Matching jobs..."):
+            logger.info("Starting matching for query=%s location=%s pages=%d", query, location, pages)
             results = run_multi_node_agent(resume, query, location, pages)
+            logger.info("Matching finished")
 
         if "matches" in results:
             st.success(f"Found {len(results['matches'])} matching jobs!")
