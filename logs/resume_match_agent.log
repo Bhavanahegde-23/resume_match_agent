@@ -1,0 +1,242 @@
+2025-11-27 23:34:28,661 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-27 23:34:28,664 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-27 23:34:35,691 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-27 23:34:38,291 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-27 23:34:38,291 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-27 23:34:43,244 WARNING [tensorflow] From C:\Users\holla\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-27 23:36:05,620 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=2
+2025-11-27 23:36:08,469 INFO [agent_graph] Resume improved successfully (length: 3343)
+2025-11-27 23:36:10,297 ERROR [fetch] Search HTTP error on page 1: 400 - {"data":[],"meta":{},"_links":{},"errors":[{"code":400,"error":"INVALID_PARAMETER","message":"400: Parameter 'employmentTypes' contains an invalid value, valid values are contractor, fulltime, parttime or temporary separated by a semicolon (;).","field":"employmentTypes"},{"code":400,"error":"INVALID_PARAMETER","message":"400: Parameter 'datePosted' contains an invalid value, valid values are week, day or empty.","field":"datePosted"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'workplaceTypes' is unknown and was ignored.","field":"workplaceTypes"},{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'page' is unknown and was ignored.","field":"page"},{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'experienceLevels' is unknown and was ignored.","field":"experienceLevels"}],"hasError":true,"hasWarning":true}
+2025-11-27 23:36:11,850 ERROR [fetch] Search HTTP error on page 2: 400 - {"data":[],"meta":{},"_links":{},"errors":[{"code":400,"error":"INVALID_PARAMETER","message":"400: Parameter 'employmentTypes' contains an invalid value, valid values are contractor, fulltime, parttime or temporary separated by a semicolon (;).","field":"employmentTypes"},{"code":400,"error":"INVALID_PARAMETER","message":"400: Parameter 'datePosted' contains an invalid value, valid values are week, day or empty.","field":"datePosted"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'workplaceTypes' is unknown and was ignored.","field":"workplaceTypes"},{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'page' is unknown and was ignored.","field":"page"},{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'experienceLevels' is unknown and was ignored.","field":"experienceLevels"}],"hasError":true,"hasWarning":true}
+2025-11-27 23:36:11,850 INFO [fetch] Total jobs from search: 0
+2025-11-27 23:36:11,855 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-27 23:36:11,855 INFO [fetch] Total jobs fetched with details: 0
+2025-11-27 23:36:11,867 INFO [__main__] Matching finished
+2025-11-29 00:19:13,444 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:19:13,446 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:19:18,556 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:19:20,776 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:19:20,784 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:21:14,374 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:21:14,374 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:21:18,030 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:21:19,280 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:21:19,280 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:22:04,155 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:22:04,155 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:22:08,408 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:22:09,620 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:22:09,620 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:22:10,655 ERROR [fetch] Details HTTP error for job_id=LTcxNTcwNjI3Mi5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:11,820 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:22:11,821 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:22:11,821 INFO [fetch] Fetching details for 20 jobs from search results
+2025-11-29 00:22:12,626 ERROR [fetch] Details HTTP error for job_id=LTcxNTcwNjI3Mi5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:13,404 ERROR [fetch] Details HTTP error for job_id=LTc1OTQzMjc5MC5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:14,141 ERROR [fetch] Details HTTP error for job_id=MTQwODE0OTc1MC5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:14,889 ERROR [fetch] Details HTTP error for job_id=LTIwNzI0MDk0NDIuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:15,542 ERROR [fetch] Details HTTP error for job_id=LTE0NTk1NzgyMjUuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:16,107 ERROR [fetch] Details HTTP error for job_id=MTQzNjEwMTgzMi5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:16,716 ERROR [fetch] Details HTTP error for job_id=LTI2MzY1NTcwMS5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:17,415 ERROR [fetch] Details HTTP error for job_id=MTA1MjM4MzU2NC5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:17,997 ERROR [fetch] Details HTTP error for job_id=MTkxNTI4OTUwOC5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:18,606 ERROR [fetch] Details HTTP error for job_id=MjA4NjYwMjg2MS5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:19,223 ERROR [fetch] Details HTTP error for job_id=LTIwMjY1MzIwMDQuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:19,766 ERROR [fetch] Details HTTP error for job_id=NTkyMjEyNTc4LlJldHJv: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:20,392 ERROR [fetch] Details HTTP error for job_id=LTIxMTcxOTQ2MjkuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:21,029 ERROR [fetch] Details HTTP error for job_id=MTY1NTQ4NDczNi5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:21,544 ERROR [fetch] Details HTTP error for job_id=MTAwNDI4OTU1LlJldHJv: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:22,087 ERROR [fetch] Details HTTP error for job_id=MjA5OTM0NjgzNi5SZXRybw==: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:22,788 ERROR [fetch] Details HTTP error for job_id=ODY1NjQ0MjExLlJldHJv: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:23,403 ERROR [fetch] Details HTTP error for job_id=LTE5NTQyODc0NTYuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:24,121 ERROR [fetch] Details HTTP error for job_id=NTQyNjU3NzE5LlJldHJv: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:24,668 ERROR [fetch] Details HTTP error for job_id=LTIwNjEyMjA3ODAuUmV0cm8=: 400 - {"data":{},"meta":{},"_links":{},"errors":[{"code":400,"error":"MISSING_PARAMETER","message":"400: Required parameter 'id' is missing.","field":"id"}],"warnings":[{"code":200,"error":"UNKNOWN_PARAMETER","message":"200: Parameter 'jobId' is unknown and was ignored.","field":"jobId"}],"hasError":true,"hasWarning":true}
+2025-11-29 00:22:24,670 INFO [fetch] Total jobs fetched with details: 20
+2025-11-29 00:23:05,040 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:23:05,040 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:23:09,069 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:23:10,297 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:23:10,304 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:23:11,942 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 00:23:11,942 INFO [fetch] Total jobs from search: 20
+2025-11-29 00:23:11,947 INFO [fetch] Fetching details for 20 jobs from search results
+2025-11-29 00:23:24,127 ERROR [fetch] Details HTTP error for job_id=MTY1NTQ4NDczNi5SZXRybw==: 429
+2025-11-29 00:23:24,127 ERROR [fetch] API error details: []
+2025-11-29 00:23:24,882 ERROR [fetch] Details HTTP error for job_id=MTAwNDI4OTU1LlJldHJv: 429
+2025-11-29 00:23:24,882 ERROR [fetch] API error details: []
+2025-11-29 00:23:25,530 ERROR [fetch] Details HTTP error for job_id=MjA5OTM0NjgzNi5SZXRybw==: 429
+2025-11-29 00:23:25,530 ERROR [fetch] API error details: []
+2025-11-29 00:23:26,121 ERROR [fetch] Details HTTP error for job_id=ODY1NjQ0MjExLlJldHJv: 429
+2025-11-29 00:23:26,121 ERROR [fetch] API error details: []
+2025-11-29 00:23:26,892 ERROR [fetch] Details HTTP error for job_id=LTE5NTQyODc0NTYuUmV0cm8=: 429
+2025-11-29 00:23:26,894 ERROR [fetch] API error details: []
+2025-11-29 00:23:27,430 ERROR [fetch] Details HTTP error for job_id=NTQyNjU3NzE5LlJldHJv: 429
+2025-11-29 00:23:27,430 ERROR [fetch] API error details: []
+2025-11-29 00:23:27,930 ERROR [fetch] Details HTTP error for job_id=LTIwNjEyMjA3ODAuUmV0cm8=: 429
+2025-11-29 00:23:27,930 ERROR [fetch] API error details: []
+2025-11-29 00:23:27,930 INFO [fetch] Total jobs fetched with details: 20
+2025-11-29 00:24:37,215 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:24:37,215 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:24:42,244 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:24:44,467 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:24:44,467 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:24:48,650 WARNING [tensorflow] From C:\Users\holla\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-29 00:25:05,777 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=2
+2025-11-29 00:25:08,476 INFO [agent_graph] Resume improved successfully (length: 2949)
+2025-11-29 00:25:10,004 ERROR [fetch] Search HTTP error on page 1: 429
+2025-11-29 00:25:10,014 ERROR [fetch] API error details: []
+2025-11-29 00:25:11,581 ERROR [fetch] Search HTTP error on page 2: 429
+2025-11-29 00:25:11,581 ERROR [fetch] API error details: []
+2025-11-29 00:25:11,588 INFO [fetch] Total jobs from search: 0
+2025-11-29 00:25:11,588 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-29 00:25:11,595 INFO [fetch] Total jobs fetched with details: 0
+2025-11-29 00:25:11,611 INFO [__main__] Matching finished
+2025-11-29 00:44:32,983 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:44:32,983 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:44:37,173 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:44:39,616 ERROR [fetch] Search HTTP error on page 1: 403
+2025-11-29 00:44:39,616 ERROR [fetch] API error details: []
+2025-11-29 00:44:39,616 INFO [fetch] Total jobs from search: 0
+2025-11-29 00:44:40,339 ERROR [fetch] Search HTTP error on page 1: 429
+2025-11-29 00:44:40,341 ERROR [fetch] API error details: []
+2025-11-29 00:44:40,342 INFO [fetch] Total jobs from search: 0
+2025-11-29 00:44:40,342 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-29 00:44:40,342 INFO [fetch] Total jobs fetched with details: 0
+2025-11-29 00:48:56,705 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:48:56,705 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:49:00,646 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:49:10,571 INFO [fetch] Found 10 jobs on page 1
+2025-11-29 00:49:10,571 INFO [fetch] Total jobs from search: 10
+2025-11-29 00:49:21,352 ERROR [fetch] Search request timeout for page 1
+2025-11-29 00:49:21,354 INFO [fetch] Total jobs from search: 0
+2025-11-29 00:49:21,354 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-29 00:49:21,357 INFO [fetch] Total jobs fetched with details: 0
+2025-11-29 00:50:43,178 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:50:43,178 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:50:47,565 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 00:50:48,316 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 00:50:48,316 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 00:50:51,805 WARNING [tensorflow] From C:\Users\holla\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-29 00:51:37,487 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=2
+2025-11-29 00:51:40,493 INFO [agent_graph] Resume improved successfully (length: 2974)
+2025-11-29 00:51:51,831 ERROR [fetch] Search request timeout for page 1
+2025-11-29 00:52:02,427 ERROR [fetch] Search request timeout for page 2
+2025-11-29 00:52:02,430 INFO [fetch] Total jobs from search: 0
+2025-11-29 00:52:02,433 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-29 00:52:02,434 INFO [fetch] Total jobs fetched with details: 0
+2025-11-29 00:52:02,442 INFO [__main__] Matching finished
+2025-11-29 01:00:50,845 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 01:00:50,848 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 01:00:56,438 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 01:00:58,760 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 01:00:58,760 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 01:01:02,643 WARNING [tensorflow] From C:\Users\holla\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-29 01:01:13,216 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=2
+2025-11-29 01:01:15,600 INFO [agent_graph] Resume improved successfully (length: 2615)
+2025-11-29 01:01:17,153 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=1
+2025-11-29 01:01:17,638 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 01:01:19,793 INFO [agent_graph] Resume improved successfully (length: 3247)
+2025-11-29 01:01:20,416 INFO [fetch] Found 20 jobs on page 2
+2025-11-29 01:01:20,416 INFO [fetch] Total jobs from search: 40
+2025-11-29 01:01:20,420 INFO [fetch] Fetching details for 40 jobs from search results
+2025-11-29 01:01:21,414 INFO [fetch] Found 20 jobs on page 1
+2025-11-29 01:01:21,416 INFO [fetch] Total jobs from search: 20
+2025-11-29 01:01:21,419 INFO [fetch] Fetching details for 20 jobs from search results
+2025-11-29 01:01:48,146 ERROR [fetch] Details HTTP error for job_id=NTQyNjU3NzE5LlJldHJv: 502
+2025-11-29 01:01:48,154 ERROR [fetch] Details HTTP error for job_id=NTQyNjU3NzE5LlJldHJv: 502
+2025-11-29 01:01:48,155 ERROR [fetch] API error details: []
+2025-11-29 01:01:48,155 ERROR [fetch] API error details: []
+2025-11-29 01:01:54,683 INFO [fetch] Total jobs fetched with details: 20
+2025-11-29 01:01:56,018 INFO [__main__] Matching finished
+2025-11-29 01:02:14,034 WARNING [fetch] Rate limited (429) for job_id=MTkxNTI4OTUwOC5SZXRybw==, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:02:16,805 WARNING [fetch] Rate limited (429) for job_id=MTkxNTI4OTUwOC5SZXRybw==, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:02:21,514 WARNING [fetch] Rate limited (429) for job_id=MTkxNTI4OTUwOC5SZXRybw==, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:02:21,514 ERROR [fetch] Details HTTP error for job_id=MTkxNTI4OTUwOC5SZXRybw==: 429
+2025-11-29 01:02:21,514 ERROR [fetch] API error details: []
+2025-11-29 01:02:22,467 WARNING [fetch] Rate limited (429) for job_id=MjA4NjYwMjg2MS5SZXRybw==, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:02:25,202 WARNING [fetch] Rate limited (429) for job_id=MjA4NjYwMjg2MS5SZXRybw==, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:02:29,804 WARNING [fetch] Rate limited (429) for job_id=MjA4NjYwMjg2MS5SZXRybw==, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:02:29,804 ERROR [fetch] Details HTTP error for job_id=MjA4NjYwMjg2MS5SZXRybw==: 429
+2025-11-29 01:02:29,804 ERROR [fetch] API error details: []
+2025-11-29 01:02:31,025 WARNING [fetch] Rate limited (429) for job_id=LTIwMjY1MzIwMDQuUmV0cm8=, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:02:33,778 WARNING [fetch] Rate limited (429) for job_id=LTIwMjY1MzIwMDQuUmV0cm8=, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:02:38,616 WARNING [fetch] Rate limited (429) for job_id=LTIwMjY1MzIwMDQuUmV0cm8=, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:02:38,616 ERROR [fetch] Details HTTP error for job_id=LTIwMjY1MzIwMDQuUmV0cm8=: 429
+2025-11-29 01:02:38,616 ERROR [fetch] API error details: []
+2025-11-29 01:02:39,806 WARNING [fetch] Rate limited (429) for job_id=NTkyMjEyNTc4LlJldHJv, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:02:42,509 WARNING [fetch] Rate limited (429) for job_id=NTkyMjEyNTc4LlJldHJv, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:02:47,215 WARNING [fetch] Rate limited (429) for job_id=NTkyMjEyNTc4LlJldHJv, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:02:47,215 ERROR [fetch] Details HTTP error for job_id=NTkyMjEyNTc4LlJldHJv: 429
+2025-11-29 01:02:47,215 ERROR [fetch] API error details: []
+2025-11-29 01:02:48,445 WARNING [fetch] Rate limited (429) for job_id=LTIxMTcxOTQ2MjkuUmV0cm8=, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:02:50,955 WARNING [fetch] Rate limited (429) for job_id=LTIxMTcxOTQ2MjkuUmV0cm8=, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:02:55,714 WARNING [fetch] Rate limited (429) for job_id=LTIxMTcxOTQ2MjkuUmV0cm8=, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:02:55,714 ERROR [fetch] Details HTTP error for job_id=LTIxMTcxOTQ2MjkuUmV0cm8=: 429
+2025-11-29 01:02:55,714 ERROR [fetch] API error details: []
+2025-11-29 01:02:57,041 WARNING [fetch] Rate limited (429) for job_id=MTY1NTQ4NDczNi5SZXRybw==, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:00,523 WARNING [fetch] Rate limited (429) for job_id=MTY1NTQ4NDczNi5SZXRybw==, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:06,673 WARNING [fetch] Rate limited (429) for job_id=MTY1NTQ4NDczNi5SZXRybw==, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:06,674 ERROR [fetch] Details HTTP error for job_id=MTY1NTQ4NDczNi5SZXRybw==: 429
+2025-11-29 01:03:06,674 ERROR [fetch] API error details: []
+2025-11-29 01:03:08,515 WARNING [fetch] Rate limited (429) for job_id=MTAwNDI4OTU1LlJldHJv, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:11,890 WARNING [fetch] Rate limited (429) for job_id=MTAwNDI4OTU1LlJldHJv, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:16,385 WARNING [fetch] Rate limited (429) for job_id=MTAwNDI4OTU1LlJldHJv, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:16,385 ERROR [fetch] Details HTTP error for job_id=MTAwNDI4OTU1LlJldHJv: 429
+2025-11-29 01:03:16,385 ERROR [fetch] API error details: []
+2025-11-29 01:03:17,627 WARNING [fetch] Rate limited (429) for job_id=MjA5OTM0NjgzNi5SZXRybw==, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:20,385 WARNING [fetch] Rate limited (429) for job_id=MjA5OTM0NjgzNi5SZXRybw==, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:25,205 WARNING [fetch] Rate limited (429) for job_id=MjA5OTM0NjgzNi5SZXRybw==, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:25,205 ERROR [fetch] Details HTTP error for job_id=MjA5OTM0NjgzNi5SZXRybw==: 429
+2025-11-29 01:03:25,205 ERROR [fetch] API error details: []
+2025-11-29 01:03:26,488 WARNING [fetch] Rate limited (429) for job_id=ODY1NjQ0MjExLlJldHJv, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:29,031 WARNING [fetch] Rate limited (429) for job_id=ODY1NjQ0MjExLlJldHJv, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:33,810 WARNING [fetch] Rate limited (429) for job_id=ODY1NjQ0MjExLlJldHJv, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:33,810 ERROR [fetch] Details HTTP error for job_id=ODY1NjQ0MjExLlJldHJv: 429
+2025-11-29 01:03:33,810 ERROR [fetch] API error details: []
+2025-11-29 01:03:35,855 WARNING [fetch] Rate limited (429) for job_id=LTE5NTQyODc0NTYuUmV0cm8=, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:39,237 WARNING [fetch] Rate limited (429) for job_id=LTE5NTQyODc0NTYuUmV0cm8=, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:44,560 WARNING [fetch] Rate limited (429) for job_id=LTE5NTQyODc0NTYuUmV0cm8=, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:44,563 ERROR [fetch] Details HTTP error for job_id=LTE5NTQyODc0NTYuUmV0cm8=: 429
+2025-11-29 01:03:44,563 ERROR [fetch] API error details: []
+2025-11-29 01:03:46,505 WARNING [fetch] Rate limited (429) for job_id=NTQyNjU3NzE5LlJldHJv, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:03:49,836 WARNING [fetch] Rate limited (429) for job_id=NTQyNjU3NzE5LlJldHJv, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:03:55,312 WARNING [fetch] Rate limited (429) for job_id=NTQyNjU3NzE5LlJldHJv, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:03:55,313 ERROR [fetch] Details HTTP error for job_id=NTQyNjU3NzE5LlJldHJv: 429
+2025-11-29 01:03:55,314 ERROR [fetch] API error details: []
+2025-11-29 01:03:57,414 WARNING [fetch] Rate limited (429) for job_id=LTIwNjEyMjA3ODAuUmV0cm8=, retrying in 2 seconds (attempt 1/3)
+2025-11-29 01:04:00,937 WARNING [fetch] Rate limited (429) for job_id=LTIwNjEyMjA3ODAuUmV0cm8=, retrying in 4 seconds (attempt 2/3)
+2025-11-29 01:04:06,547 WARNING [fetch] Rate limited (429) for job_id=LTIwNjEyMjA3ODAuUmV0cm8=, retrying in 8 seconds (attempt 3/3)
+2025-11-29 01:04:06,547 ERROR [fetch] Details HTTP error for job_id=LTIwNjEyMjA3ODAuUmV0cm8=: 429
+2025-11-29 01:04:06,547 ERROR [fetch] API error details: []
+2025-11-29 01:04:06,558 INFO [fetch] Total jobs fetched with details: 40
+2025-11-29 01:04:13,154 INFO [__main__] Matching finished
+2025-11-29 17:13:38,224 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 17:13:38,224 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 17:13:42,735 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 17:13:44,773 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 17:13:44,775 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 17:13:48,689 WARNING [tensorflow] From C:\Users\holla\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-29 17:14:07,375 INFO [sentence_transformers.SentenceTransformer] Use pytorch device_name: cpu
+2025-11-29 17:14:07,377 INFO [sentence_transformers.SentenceTransformer] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-29 17:14:12,660 INFO [matcher] SentenceTransformer model loaded: all-MiniLM-L6-v2
+2025-11-29 17:14:13,929 ERROR [fetch] Search HTTP error on page 1: 429
+2025-11-29 17:14:13,935 ERROR [fetch] API error details: []
+2025-11-29 17:14:13,935 INFO [fetch] Total jobs from search: 0
+2025-11-29 17:14:13,941 INFO [fetch] Fetching details for 0 jobs from search results
+2025-11-29 17:14:13,944 INFO [fetch] Total jobs fetched with details: 0
+2025-11-29 18:01:20,064 INFO [__main__] Starting matching for query=Data Scientist location=Remote pages=2
+2025-11-29 18:01:22,885 INFO [agent_graph] Resume improved successfully (length: 3324)
+2025-11-29 18:01:24,521 ERROR [fetch] Search HTTP error on page 1: 429
+2025-11-29 18:01:24,521 ERROR [fetch] API error details: []
+2025-11-29 18:01:26,049 ERROR [fetch] Search HTTP error on page 2: 429
+2025-11-29 18:01:26,049 ERROR [fetch] API error details: []
+2025-11-29 18:01:26,057 INFO [fetch] Total jobs from search: 0
+2025-11-29 18:01:26,059 INFO [fetch] Total jobs fetched from search: 0
+2025-11-29 18:01:26,062 INFO [agent_graph] Found 0 matches out of 0 jobs
+2025-11-29 18:01:26,073 INFO [agent_graph] notify_user_node: Found 0 matching jobs
+2025-11-29 18:01:26,080 INFO [__main__] Matching finished
